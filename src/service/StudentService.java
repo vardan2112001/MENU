@@ -100,7 +100,6 @@ public class StudentService {
                         count++;
                     }
                 }
-
             }
                  Student[] Boys = new Student[count];
             if(count == 0){
