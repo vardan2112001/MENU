@@ -11,6 +11,21 @@ public class Student {
     public int sum(int a , int b){
         return a + b ;
     }
+    public Student(){
+
+    }
+    public Student(String name,int year){
+        this.name=name;
+        this.year=year;
+    }
+    public Student(String name,String surname,int year,double mark,char gender,boolean PHD){
+        this.name=name;
+        this.surname=surname;
+        this.year=year;
+        this.mark=mark;
+        this.gender=gender;
+        this.PHD=PHD;
+    }
     public void  setName(String name ){
         this.name = name ;
     }
@@ -55,8 +70,9 @@ public class Student {
         System.out.println("Year: " + year);
         System.out.println("Mark: " + mark);
         System.out.println("Gender: " + (gender=='M'?"Male":"Female"));
-        System.out.println("PHD: " + (PHD==true ? "Yes":"NO"));
+        System.out.println("PHD: " + (PHD==false?"No":"Yes"));
     }
+
 
 }
 
